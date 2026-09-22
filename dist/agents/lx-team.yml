@@ -34,4 +34,4 @@ toolsList:
   - run-agent
   - load-skill
   - load-task
-  - query-webpage
+  - read-webpage

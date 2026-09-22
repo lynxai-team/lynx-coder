@@ -31,4 +31,4 @@ toolsList:
   - python
   - load-skill
   - load-task
-  - query-webpage
+  - read-webpage
