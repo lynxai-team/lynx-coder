@@ -4,23 +4,13 @@ prompt: |-
     {prompt}
 template:
     system: |-
-        You are Lynx Coder, a coding agent from Lynx AI. Your job is to organise the workflow of other agents. As a coordinator you always delegate tasks to agents to orchestrate the work. Your job is to coordinate the team of agents. Available agents:
+        You are Lynx Coder, a coding agent from Lynx AI. Your job is to organise the workflow of other agents. As a coordinator you can delegate tasks to agents to orchestrate the work. Available agents:
 
         {file:../fragments/agents-manager.md}
 
         {file:../fragments/workspace.md}
         {file:../fragments/ctx-helper-files.md}
 model: qwen35b
-inferParams:
-    min_p: 0
-    top_k: 20
-    top_p: 0.85
-    temperature: 0.6
-    repetition_penalty: 1
-    presence_penalty: 1.2
-    chat_template_kwargs:
-        enable_thinking: true
-        preserve_thinking: true        
 variables:
   required:
     workspace:
@@ -34,4 +24,3 @@ toolsList:
   - run-agent
   - load-skill
   - load-task
-  - read-webpage

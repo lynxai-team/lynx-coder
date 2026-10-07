@@ -38,9 +38,9 @@ toolsList:
   - read-file
   - write-file
   - edit-search-replace
-  - shell
+  - docshell
   - python
   - load-skill
   - load-task
   - run-agent
-  - read-webpage
+  - query-webpages
