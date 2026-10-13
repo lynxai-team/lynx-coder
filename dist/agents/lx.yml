@@ -8,6 +8,7 @@ template:
 
       {file:../fragments/workspace.md}
       {file:../fragments/ctx-helper-files.md}
+model: qwen35b
 variables:
   required:
     workspace:
