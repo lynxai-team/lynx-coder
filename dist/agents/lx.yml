@@ -22,3 +22,4 @@ toolsList:
   - load-skill
   - load-task
   - query-webpages
+  - search
